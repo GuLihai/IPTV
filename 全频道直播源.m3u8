@@ -5,19 +5,19 @@ http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221226675/index.m3u8
 #EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/央视频道/CCTV2.png" group-title="央视免费",CCTV-2 财经
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227558/index.m3u8
 #EXTINF:-1 tvg-id="3" tvg-name="CCTV3" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/央视频道/CCTV3.png" group-title="央视免费",CCTV-3 综艺
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227215/index.m3u8
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227437/index.m3u8
 #EXTINF:-1 tvg-id="4" tvg-name="CCTV4" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/央视频道/CCTV4.png" group-title="央视免费",CCTV-4 中文国际
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221226692/index.m3u8
 #EXTINF:-1 tvg-id="5" tvg-name="CCTV5" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/央视频道/CCTV5.png" group-title="央视免费",CCTV-5 体育
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227218/index.m3u8
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227425/index.m3u8
 #EXTINF:-1 tvg-id="6" tvg-name="CCTV5+" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/央视频道/CCTV5+.png" group-title="央视免费",CCTV-5+ 体育赛事
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221226198/index.m3u8
 #EXTINF:-1 tvg-id="7" tvg-name="CCTV6" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/央视频道/CCTV6.png" group-title="央视免费",CCTV-6 电影
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227221/index.m3u8
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227428/index.m3u8
 #EXTINF:-1 tvg-id="8" tvg-name="CCTV7" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/央视频道/CCTV7.png" group-title="央视免费",CCTV-7 国防军事
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221226175/index.m3u8
 #EXTINF:-1 tvg-id="9" tvg-name="CCTV8" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/央视频道/CCTV8.png" group-title="央视免费",CCTV-8 电视剧
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227325/index.m3u8
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227431/index.m3u8
 #EXTINF:-1 tvg-id="10" tvg-name="CCTV9" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/央视频道/CCTV9.png" group-title="央视免费",CCTV-9 纪录
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221226174/index.m3u8
 #EXTINF:-1 tvg-id="11" tvg-name="CCTV10" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/央视频道/CCTV10.png" group-title="央视免费",CCTV-10 科教
@@ -25,9 +25,9 @@ http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227562/index.m3u8
 #EXTINF:-1 tvg-id="12" tvg-name="CCTV11" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/央视频道/CCTV11.png" group-title="央视免费",CCTV-11 戏曲
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227537/index.m3u8
 #EXTINF:-1 tvg-id="13" tvg-name="CCTV12" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/央视频道/CCTV12.png" group-title="央视免费",CCTV-12 社会与法
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227343/index.m3u8
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227543/index.m3u8
 #EXTINF:-1 tvg-id="14" tvg-name="CCTV13" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/央视频道/CCTV13.png" group-title="央视免费",CCTV-13 新闻
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227449/index.m3u8
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227446/index.m3u8
 #EXTINF:-1 tvg-id="15" tvg-name="CCTV14" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/央视频道/CCTV14.png" group-title="央视免费",CCTV-14 少儿
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227546/index.m3u8
 #EXTINF:-1 tvg-id="16" tvg-name="CCTV15" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/央视频道/CCTV15.png" group-title="央视免费",CCTV-15 音乐
@@ -35,7 +35,7 @@ http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227565/index.m3u8
 #EXTINF:-1 tvg-id="7249" tvg-name="CCTV16" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/央视频道/CCTV16.png" group-title="央视免费",CCTV-16 奥林匹克
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227071/index.m3u8
 #EXTINF:-1 tvg-id="7249" tvg-name="CCTV16" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/央视频道/CCTV16.png" group-title="央视免费",CCTV-16 奥林匹克 4K
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227416/index.m3u8
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227709/index.m3u8
 #EXTINF:-1 tvg-id="17" tvg-name="CCTV17" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/央视频道/CCTV17.png" group-title="央视免费",CCTV-17 农业农村
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227568/index.m3u8
 #EXTINF:-1 tvg-id="22" tvg-name="CCTV4EUO" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/央视频道/CCTV4EUO.png" group-title="央视免费",CCTV-4 中文国际·欧洲
@@ -43,16 +43,18 @@ http://120.234.5.29:6000/udp/239.21.0.107:3768
 #EXTINF:-1 tvg-id="23" tvg-name="CCTV4AME" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/央视频道/CCTV4AME.png" group-title="央视免费",CCTV-4 中文国际·美洲
 http://120.234.5.29:6000/udp/239.21.0.108:3772
 #EXTINF:-1 tvg-id="106" tvg-name="CCTV4K" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/央视频道/CCTV4K.png" group-title="央视免费",CCTV-4K 超高清
+http://47.108.251.46:8767/cctv4k.m3u8
+#EXTINF:-1 tvg-id="106" tvg-name="CCTV4K" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/央视频道/CCTV4K.png" group-title="央视免费",CCTV-4K 超高清
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227623/index.m3u8
 #EXTINF:-1 tvg-id="CCTV8K" tvg-name="CCTV8K" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/央视频道/CCTV8K.png" group-title="央视免费",CCTV-8K 超高清
-
+http://47.108.251.46:8767/cctv8k.m3u8
 
 #EXTINF:-1 tvg-id="36" tvg-name="辽宁卫视" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/卫视频道/辽宁卫视.png" group-title="辽宁",辽宁卫视
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221226689/index.m3u8
 #EXTINF:-1 tvg-id="6006" tvg-name="辽宁北方" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/地方频道/辽宁/辽宁北方.png" group-title="辽宁",辽宁北方
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227663/index.m3u8
 #EXTINF:-1 tvg-id="6001" tvg-name="辽宁都市" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/地方频道/辽宁/辽宁都市.png" group-title="辽宁",辽宁都市
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221226760/index.m3u8
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227569/index.m3u8
 #EXTINF:-1 tvg-id="6005" tvg-name="辽宁公共" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/地方频道/辽宁/辽宁公共.png" group-title="辽宁",辽宁公共
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227658/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="辽宁教育青少" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/地方频道/辽宁/辽宁教育青少.png" group-title="辽宁",辽宁教育青少
@@ -64,21 +66,17 @@ http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227657/index.m3u8
 #EXTINF:-1 tvg-id="6007" tvg-name="辽宁体育" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/地方频道/辽宁/辽宁体育.png" group-title="辽宁",辽宁体育休闲
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227654/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="辽宁宜家购物" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/地方频道/辽宁/辽宁宜家购物.png" group-title="辽宁",辽宁宜家购物
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227309/index.m3u8
-#EXTINF:-1 tvg-id=""  tvg-name="辽宁移动电视" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/地方频道/辽宁/辽宁移动电视.png" group-title="辽宁",辽宁移动电视
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227328/index.m3u8
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227572/index.m3u8
 #EXTINF:-1 tvg-id="6002" tvg-name="辽宁影视剧" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/地方频道/辽宁/辽宁影视.png" group-title="辽宁",辽宁影视剧
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221226738/index.m3u8
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227651/index.m3u8
 #EXTINF:-1 tvg-id="6009" tvg-name="沈阳新闻" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/地方频道/辽宁/沈阳新闻综合.png" group-title="辽宁",沈阳新闻综合
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227563/index.m3u8
-#EXTINF:-1 tvg-id="1307" tvg-name="新动漫" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/地方频道/辽宁/新动漫.png" group-title="辽宁",新动漫
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221226818/index.m3u8
 #EXTINF:-1 tvg-id="00" tvg-name="家庭理财" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/地方频道/辽宁/家庭理财.png" group-title="辽宁",家庭理财
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221226754/index.m3u8
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227596/index.m3u8
 #EXTINF:-1 tvg-id="00" tvg-name="盘锦新闻综合" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/地方频道/辽宁/盘锦都市.png" group-title="辽宁",盘锦新闻综合 SD
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227529/index.m3u8
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227751/index.m3u8
 #EXTINF:-1 tvg-id="00" tvg-name="盘锦都市" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/地方频道/辽宁/盘锦都市.png" group-title="辽宁",盘锦都市
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227495/index.m3u8
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227659/index.m3u8
 #EXTINF:-1 tvg-id="00" tvg-name="阜新综合" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/地方频道/辽宁/阜新综合.png" group-title="辽宁",阜新综合 SD
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227717/index.m3u8
 #EXTINF:-1 tvg-id="00" tvg-name="阜新教育" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/地方频道/辽宁/阜新教育.png" group-title="辽宁",阜新教育 SD
@@ -94,7 +92,7 @@ http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227727/index.m3u8
 #EXTINF:-1 tvg-id="6241" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/央视频道/CHC影迷电影.png" tvg-name="CHC高清电影" group-title="央视付费",CHC影迷电影
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227635/index.m3u8
 #EXTINF:-1 tvg-id="6558" tvg-name="第一剧场" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/央视频道/第一剧场.png" group-title="央视付费",CCTV-第一剧场
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227724/index.m3u8
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227730/index.m3u8
 #EXTINF:-1 tvg-id="6562" tvg-name="怀旧剧场" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/央视频道/怀旧剧场.png" group-title="央视付费",CCTV-怀旧剧场
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227733/index.m3u8
 #EXTINF:-1 tvg-id="6559" tvg-name="风云剧场" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/央视频道/风云剧场.png" group-title="央视付费",CCTV-风云剧场
@@ -161,7 +159,7 @@ http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221226195/index.m3u8
 #EXTINF:-1 tvg-id="30" tvg-name="北京卫视" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/卫视频道/北京卫视.png" group-title="卫视",北京卫视 4K
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227656/index.m3u8
 #EXTINF:-1 tvg-id="61" tvg-name="兵团卫视" tvg-logo="https://gulihai.github.io/IPTV/http://epg.51zmt.top:8000/tb1/ws/bingtuan.png" group-title="卫视",兵团卫视
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227464/index.m3u8
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227726/index.m3u8
 #EXTINF:-1 tvg-id="40" tvg-name="重庆卫视" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/卫视频道/重庆卫视.png" group-title="卫视",重庆卫视
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227618/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="大湾区卫视" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/卫视频道/大湾区卫视.png"  group-title="卫视",大湾区卫视 SD4:3
@@ -207,7 +205,7 @@ http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227619/index.m3u8
 #EXTINF:-1 tvg-id="70" tvg-name="康巴卫视" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/卫视频道/康巴卫视.png" group-title="卫视",康巴卫视 SD4:3
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227491/index.m3u8
 #EXTINF:-1 tvg-id="52" tvg-name="内蒙古卫视" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/卫视频道/内蒙古卫视.png" group-title="卫视",内蒙古卫视 SD
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221226155/index.m3u8
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227585/index.m3u8
 #EXTINF:-1 tvg-id="53" tvg-name="宁夏卫视" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/卫视频道/宁夏卫视.png" group-title="卫视",宁夏卫视
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227494/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="农林卫视" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/卫视频道/农林卫视.png" group-title="陕西",农林卫视 SD4:3
@@ -221,10 +219,10 @@ http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227573/index.m3u8
 #EXTINF:-1 tvg-id="38" tvg-name="山东卫视" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/卫视频道/山东卫视.png" group-title="卫视",山东卫视 4K
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227621/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="山东教育卫视" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/卫视频道/山东教育卫视.png" group-title="山东",山东教育卫视 SD4:3
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227166/index.m3u8
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227620/index.m3u8
 #EXTINF:-1 tvg-id="54" tvg-name="山西卫视" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/卫视频道/山西卫视.png" group-title="卫视",山西卫视 SD
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221226137/index.m3u8
-#EXTINF:-1,tvg-id="55" tvg-name="陕西卫视" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/卫视频道/陕西卫视.png" group-title="卫视",陕西卫视 SD4:3
+#EXTINF:-1 tvg-id="55" tvg-name="陕西卫视" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/卫视频道/陕西卫视.png" group-title="卫视",陕西卫视 SD4:3
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227588/index.m3u8
 #EXTINF:-1 tvg-id="72" tvg-name="三沙卫视" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/卫视频道/三沙卫视.png" group-title="卫视" ,三沙卫视 SD4:3
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227610/index.m3u8
@@ -255,13 +253,13 @@ http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227542/index.m3u8
 
 
 #EXTINF:-1 tvg-name="睛彩竞技" group-title="睛彩频道",睛彩竞技
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227417/index.m3u8
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227670/index.m3u8
 #EXTINF:-1 tvg-name="睛彩青少" group-title="睛彩频道",睛彩青少
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227420/index.m3u8
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227587/index.m3u8
 #EXTINF:-1 tvg-name="睛彩广场舞" group-title="睛彩频道",睛彩广场舞
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227423/index.m3u8
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227590/index.m3u8
 #EXTINF:-1 tvg-name="睛彩篮球" group-title="睛彩频道",睛彩篮球
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227478/index.m3u8
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227673/index.m3u8
 
 
 #EXTINF:-1 tvg-name="求索纪录" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/数字频道/求索纪录.png" group-title="求索频道",求索纪录
@@ -281,25 +279,32 @@ http://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_6660.m3u8
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227653/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="书画" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/数字频道/书画.png" group-title="数字频道",书画 SD
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227650/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="足球频道" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/数字频道/足球频道.png" group-title="数字频道",足球频道 SD
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227720/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="环球奇观" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/数字频道/环球奇观.png" group-title="数字频道",环球奇观 SD
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227760/index.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-name="嘉佳卡通" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/卡通频道/嘉佳卡通.png" group-title="卡通频道",嘉佳卡通 SD
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221226744/index.m3u8
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227672/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="优漫卡通" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/卡通频道/优漫卡通.png" group-title="卡通频道",优漫卡通 SD
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221226768/index.m3u8
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227676/index.m3u8
 
 
 #EXTINF:-1 tvg-id="" tvg-name="家有购物" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/购物频道/家有购物.png" group-title="购物频道",家有购物 SD
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221226985/index.m3u8
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227703/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="聚鲨环球购物" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/购物频道/聚鲨环球购物.png" group-title="购物频道",聚鲨环球购物 SD
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227044/index.m3u8
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227667/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="央广购物" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/购物频道/央广购物.png" group-title="购物频道",央广购物 SD
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227105/index.m3u8
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227582/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="好享购物" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/购物频道/好享购物.png" group-title="购物频道",好享购物 HD
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221226663/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="优购物" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/卡通频道/优购物.png" group-title="购物频道",优购物 SD
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227578/index.m3u8
 
 
 
 #EXTINF:-1 tvg-id="" tvg-name="BTV纪实科教" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/beijingjishi.png" group-title="北京",北京纪实科教
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227294/index.m3u8
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227617/index.m3u8
 #EXTINF:-1 tvg-id="67" tvg-name="卡酷动画" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/kaku.png" group-title="北京",北京卡酷少儿 SD
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221226157/index.m3u8
 
@@ -311,9 +316,9 @@ http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227721/index.m3u8
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227708/index.m3u8
 
 #EXTINF:-1 group-title="湖南" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jinyingjishi.png",金鹰纪实
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227291/index.m3u8
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227700/index.m3u8
 #EXTINF:-1 group-title="湖南" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/jinyingkatong.png",金鹰卡通
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227300/index.m3u8
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227669/index.m3u8
 #EXTINF:-1 group-title="湖南" tvg-logo="https://live.fanmingming.com/tv/茶.png",茶友频道
 
 #EXTINF:-1 group-title="湖南" tvg-logo="https://live.fanmingming.com/tv/快乐垂钓.png",快乐垂钓
@@ -616,68 +621,74 @@ https://dqhxk7sbp7xog.cloudfront.net/hls-live/goodtv/_definst_/liveevent/live-ch
 https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/移动咪咕/移动咪咕.png" group-title="移动咪咕",咪咕视频_64
+#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/咪视界/咪视界.png" group-title="咪视界",咪视界_01
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227293/index.m3u8
+#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/咪视界/咪视界.png" group-title="咪视界",咪视界_02
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227296/index.m3u8
-#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/移动咪咕/移动咪咕.png" group-title="移动咪咕",咪咕视频_65
+#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/咪视界/咪视界.png" group-title="咪视界",咪视界_03
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227299/index.m3u8
-#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/移动咪咕/移动咪咕.png" group-title="移动咪咕",咪咕视频_66
+#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/咪视界/咪视界.png" group-title="咪视界",咪视界_04
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227302/index.m3u8
-#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/移动咪咕/移动咪咕.png" group-title="移动咪咕",咪咕视频_67
+#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/咪视界/咪视界.png" group-title="咪视界",咪视界_05
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227305/index.m3u8
-#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/移动咪咕/移动咪咕.png" group-title="移动咪咕",咪咕视频_68
+#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/咪视界/咪视界.png" group-title="咪视界",咪视界_06
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227308/index.m3u8
-#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/移动咪咕/移动咪咕.png" group-title="移动咪咕",咪咕视频_70
+#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/咪视界/咪视界.png" group-title="咪视界",咪视界_07
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227314/index.m3u8
+#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/咪视界/咪视界.png" group-title="咪视界",咪视界_08
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227317/index.m3u8
-#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/移动咪咕/移动咪咕.png" group-title="移动咪咕",咪咕视频_71
+#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/咪视界/咪视界.png" group-title="咪视界",咪视界_09
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227320/index.m3u8
-#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/移动咪咕/移动咪咕.png" group-title="移动咪咕",咪咕视频_72
+#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/咪视界/咪视界.png" group-title="咪视界",咪视界_10
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227323/index.m3u8
-#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/移动咪咕/移动咪咕.png" group-title="移动咪咕",咪咕视频_73
+#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/咪视界/咪视界.png" group-title="咪视界",咪视界_11
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227326/index.m3u8
-#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/移动咪咕/移动咪咕.png" group-title="移动咪咕",咪咕视频_74
+#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/咪视界/咪视界.png" group-title="咪视界",咪视界_12
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227366/index.m3u8
-#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/移动咪咕/移动咪咕.png" group-title="移动咪咕",咪咕视频_75
+#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/咪视界/咪视界.png" group-title="咪视界",咪视界_13
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227369/index.m3u8
-#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/移动咪咕/移动咪咕.png" group-title="移动咪咕",咪咕视频_76
+#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/咪视界/咪视界.png" group-title="咪视界",咪视界_14
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227372/index.m3u8
-#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/移动咪咕/移动咪咕.png" group-title="移动咪咕",咪咕视频_77
+#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/咪视界/咪视界.png" group-title="咪视界",咪视界_15
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227375/index.m3u8
-#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/移动咪咕/移动咪咕.png" group-title="移动咪咕",咪咕视频_78
+#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/咪视界/咪视界.png" group-title="咪视界",咪视界_16
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227378/index.m3u8
-#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/移动咪咕/移动咪咕.png" group-title="移动咪咕",咪咕视频_79
+#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/咪视界/咪视界.png" group-title="咪视界",咪视界_17
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227381/index.m3u8
-#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/移动咪咕/移动咪咕.png" group-title="移动咪咕",咪咕视频_80
+#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/咪视界/咪视界.png" group-title="咪视界",咪视界_18
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227384/index.m3u8
-#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/移动咪咕/移动咪咕.png" group-title="移动咪咕",咪咕视频_81
+#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/咪视界/咪视界.png" group-title="咪视界",咪视界_19
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227387/index.m3u8
-#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/移动咪咕/移动咪咕.png" group-title="移动咪咕",咪咕视频_82
+#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/咪视界/咪视界.png" group-title="咪视界",咪视界_20
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227390/index.m3u8
-#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/移动咪咕/移动咪咕.png" group-title="移动咪咕",咪咕视频_84
+#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/咪视界/咪视界.png" group-title="咪视界",咪视界_21
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227406/index.m3u8
-#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/移动咪咕/移动咪咕.png" group-title="移动咪咕",咪咕视频_85
+#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/咪视界/咪视界.png" group-title="咪视界",咪视界_22
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227409/index.m3u8
-#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/移动咪咕/移动咪咕.png" group-title="移动咪咕",咪咕视频_86
+#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/咪视界/咪视界.png" group-title="咪视界",咪视界_23
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227412/index.m3u8
-#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/移动咪咕/移动咪咕.png" group-title="移动咪咕",咪咕视频_87
+#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/咪视界/咪视界.png" group-title="咪视界",咪视界_24
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227427/index.m3u8
+#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/咪视界/咪视界.png" group-title="咪视界",咪视界_25
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227430/index.m3u8
-#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/移动咪咕/移动咪咕.png" group-title="移动咪咕",咪咕视频_88
+#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/咪视界/咪视界.png" group-title="咪视界",咪视界_26
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227433/index.m3u8
+#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/咪视界/咪视界.png" group-title="咪视界",咪视界_27
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227436/index.m3u8
-#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/移动咪咕/移动咪咕.png" group-title="移动咪咕",咪咕视频_89
+#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/咪视界/咪视界.png" group-title="咪视界",咪视界_28
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227439/index.m3u8
-#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/移动咪咕/移动咪咕.png" group-title="移动咪咕",咪咕视频_90
+#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/咪视界/咪视界.png" group-title="咪视界",咪视界_29
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227442/index.m3u8
-#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/移动咪咕/移动咪咕.png" group-title="移动咪咕",咪咕视频_91
+#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/咪视界/咪视界.png" group-title="咪视界",咪视界_30
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227445/index.m3u8
-#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/移动咪咕/移动咪咕.png" group-title="移动咪咕",咪咕视频_92
+#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/咪视界/咪视界.png" group-title="咪视界",咪视界_31
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227448/index.m3u8
-#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/移动咪咕/移动咪咕.png" group-title="移动咪咕",咪咕视频_93
+#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/咪视界/咪视界.png" group-title="咪视界",咪视界_32
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227451/index.m3u8
-#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/移动咪咕/移动咪咕.png" group-title="移动咪咕",至臻视界 4K
+#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/咪视界/咪视界.png" group-title="咪视界",咪视界_01 4K
 http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227311/index.m3u8
-#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/移动咪咕/移动咪咕.png" group-title="移动咪咕",咪咕视频_69 4K
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227311/index.m3u8
-#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/移动咪咕/移动咪咕.png" group-title="移动咪咕",咪咕视频_83 4K
-http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227311/index.m3u8
+#EXTINF:-1 tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/咪视界/咪视界.png" group-title="咪视界",咪视界_02 4K
+http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227393/index.m3u8
 
 
 #EXTINF:-1 tvg-id="00" tvg-name="iHOT 爱电竞" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/iHOT频道/iHOT 爱电竞.png" group-title="iHOT频道",iHOT 爱科幻
@@ -741,50 +752,9 @@ http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227311/index.m3u8
 #EXTINF:-1 tvg-id="00" tvg-name="iHOT 爱探索" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/iHOT频道/iHOT 爱探索.png" group-title="iHOT频道",
 
 
-
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/熊猫频道/熊猫频道.png" group-title="熊猫频道",都江堰青青
-http://gcalic.v.myalicdn.com/gc/xiongmao20_1/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/熊猫频道/熊猫频道.png" group-title="熊猫频道",都江堰妃妃
-http://gcalic.v.myalicdn.com/gc/xiongmao13_1/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/熊猫频道/熊猫频道.png" group-title="熊猫频道",都江堰娅祥
-http://gcalic.v.myalicdn.com/gc/xiongmao15_1/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/熊猫频道/熊猫频道.png" group-title="熊猫频道",都江堰英英
-http://gcalic.v.myalicdn.com/gc/xiongmao16_1/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/熊猫频道/熊猫频道.png" group-title="熊猫频道",怡然2
-http://gcalic.v.myalicdn.com/gc/xiongmao18_1/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/熊猫频道/熊猫频道.png" group-title="熊猫频道",基地幼年园1
-http://gcalic.v.myalicdn.com/gc/xiongmao03_1/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/熊猫频道/熊猫频道.png" group-title="熊猫频道",基地幼年园2
-http://gcalic.v.myalicdn.com/gc/xiongmao04_1/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/熊猫频道/熊猫频道.png" group-title="熊猫频道",基地母子园1
-http://gcalic.v.myalicdn.com/gc/xiongmao07_1/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/熊猫频道/熊猫频道.png" group-title="熊猫频道",基地母子园2
-http://gcalic.v.myalicdn.com/gc/xiongmao08_1/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/熊猫频道/熊猫频道.png" group-title="熊猫频道",基地幼儿园1
-http://gcalic.v.myalicdn.com/gc/xiongmao05_1/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/熊猫频道/熊猫频道.png" group-title="熊猫频道",基地幼儿园2
-http://gcalic.v.myalicdn.com/gc/xiongmao06_1/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/熊猫频道/熊猫频道.png" group-title="熊猫频道",基地成年园1
-http://gcalic.v.myalicdn.com/gc/xiongmao01_1/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/熊猫频道/熊猫频道.png" group-title="熊猫频道",基地成年园2
-http://gcalic.v.myalicdn.com/gc/xiongmao02_1/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/熊猫频道/熊猫频道.png" group-title="熊猫频道",基地别墅1
-http://gcalic.v.myalicdn.com/gc/xiongmao09_1/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/熊猫频道/熊猫频道.png" group-title="熊猫频道",基地别墅2
-http://gcalic.v.myalicdn.com/gc/xiongmao10_1/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/熊猫频道/熊猫频道.png" group-title="熊猫频道",大丰麋鹿
-http://gcalic.v.myalicdn.com/gc/xiongmao23_1/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/熊猫频道/熊猫频道.png" group-title="熊猫频道",白马雪山
-http://gcalic.v.myalicdn.com/gc/xiongmao24_1/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/熊猫频道/熊猫频道.png" group-title="熊猫频道",成都高清
-http://gcalic.v.myalicdn.com/gc/ipanda_1td/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://gulihai.github.io/IPTV/TV-Logo/熊猫频道/熊猫频道.png" group-title="熊猫频道",都江堰高清
-http://gcalic.v.myalicdn.com/gc/ipanda1000_1td/index.m3u8
-
-
 #EXTINF:-1 group-title="监控系统",镜头1
 rtsp://admin:GuLihai5211314@192.168.1.11:8554/Streaming/Channels/101
 #EXTINF:-1 group-title="监控系统",镜头2
 rtsp://admin:GuLihai5211314@192.168.1.11:8554/h264/ch1/main/av_stream
 #EXTINF:-1 group-title="监控系统",镜头3
-rtsp://admin:12345678@192.168.1.2:554/ cam/realmonitor? channel=1&subtype=0
+rtsp://admin:12345678@192.168.1.4:8554/profile0
